@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio | Siti Rosmayanti</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f0f8ff;
+            color: #263849;
+        }
+
+        /* NAVBAR */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 3px 15px #0000000d;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #4682b4;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #34495e;
+            margin-left: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #4682b4;
+        }
+
+        section {
+            padding: 85px 10%;
+        }
+
+        /* HOME */
+        .home {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .home-text h3 {
+            color: #4682b4;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .home-text h1 {
+            font-size: 48px;
+            color: #263849;
+            margin-bottom: 15px;
+        }
+
+        .home-text h2 {
+            color: #4682b4;
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .home-text p {
+            line-height: 1.8;
+            color: #617386;
+            max-width: 520px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 13px 25px;
+            background: #4682b4;
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #315f88;
+            transform: translateY(-3px);
+        }
+
+        .profile {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 9px solid #d6ecff;
+            background: #d6ecff;
+            box-shadow: 0 8px 25px #4682b433;
+        }
+
+        /* JUDUL */
+        .heading {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 40px;
+            color: #4682b4;
+        }
+
+        /* ABOUT */
+        .about {
+            background: #e1f1ff;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 2;
+            color: #617386;
+            font-size: 16px;
+        }
+
+        /* CARD */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 22px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 5px 20px #4682b41a;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 25px #4682b433;
+        }
+
+        .card h3 {
+            color: #4682b4;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #617386;
+            line-height: 1.8;
+            word-break: break-word;
+        }
+
+        /* PROJECT */
+        .projects {
+            background: #e1f1ff;
+        }
+
+        /* CONTACT */
+        .contact {
+            text-align: center;
+            background: #f0f8ff;
+        }
+
+        .contact-intro {
+            color: #617386;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .contact .btn {
+            margin-top: 18px;
+            font-size: 13px;
+            padding: 11px 17px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #4682b4;
+            color: white;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+                justify-content: center;
+            }
+
+            .home-text h1 {
+                font-size: 35px;
+            }
+
+            .profile {
+                width: 210px;
+                height: 210px;
+            }
+
+            section {
+                padding: 60px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">SitiPortfolio.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+
+        <div class="home-text">
+            <h3>HALO, SELAMAT DATANG!</h3>
+
+            <h1>Siti Rosmayanti</h1>
+
+            <h2>Mahasiswa Sistem Informasi</h2>
+
+            <p>
+                Selamat datang di website portofolio saya.
+                Saya adalah mahasiswa Sistem Informasi yang
+                memiliki semangat untuk belajar, berkembang,
+                berkreasi, dan mengenal lebih jauh dunia teknologi.
+            </p>
+
+            <a href="#about" class="btn">Kenali Saya</a>
+        </div>
+
+        <img
+            src="d:\PORTOFOLIO_YANTI\siti rosmayanti.jpeg"
+            alt="Foto Profil Siti Rosmayanti"
+            class="profile"
+        >
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <h2 class="heading">About Me</h2>
+
+        <p>
+            Perkenalkan, nama saya Siti Rosmayanti.
+            Saya merupakan mahasiswa Program Studi Sistem Informasi.
+            Saya tertarik mempelajari teknologi informasi,
+            desain grafis, pengembangan website, dan berbagai
+            hal baru di bidang teknologi. Saya senang mencoba
+            hal baru serta terus mengembangkan kemampuan diri
+            untuk menjadi pribadi yang lebih baik.
+        </p>
+
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+
+        <h2 class="heading">My Education</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🎓 Pendidikan</h3>
+                <p>
+                    Mahasiswa Program Studi Sistem Informasi.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>📚 Bidang Studi</h3>
+                <p>
+                    Teknologi Informasi dan Sistem Informasi.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+
+        <h2 class="heading">My Skills</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Microsoft Office</h3>
+                <p>
+                    Mempelajari Microsoft Word, Excel,
+                    dan PowerPoint.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Canva Design</h3>
+                <p>
+                    Membuat desain kreatif, poster,
+                    dan presentasi.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>
+                    Mempelajari HTML, CSS,
+                    dan pembuatan website.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+
+        <h2 class="heading">My Projects</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Website Promosi Yamaha</h3>
+                <p>
+                    Proyek pembuatan website untuk
+                    memperkenalkan dan mempromosikan
+                    produk sepeda motor Yamaha.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Desain Canva</h3>
+                <p>
+                    Membuat desain grafis, logo,
+                    poster, dan media presentasi.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Artificial Intelligence</h3>
+                <p>
+                    Mengerjakan proyek pembelajaran
+                    kecerdasan buatan dan machine learning.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <h2 class="heading">Contact Me</h2>
+
+        <p class="contact-intro">
+            Terima kasih sudah mengunjungi portofolio saya.
+            Jangan ragu untuk menghubungi saya melalui media sosial.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Email</h3>
+                <p>sitirosmayanti813@gmail.com</p>
+                <a class="btn"
+                   href="mailto:sitirosmayanti813@gmail.com">
+                   Kirim Email
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>WhatsApp</h3>
+                <p>083841896871</p>
+                <a class="btn"
+                   href="https://wa.me/6283841896871"
+                   target="_blank">
+                   Chat WhatsApp
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>Instagram</h3>
+                <p>@sitirosmayanti04</p>
+                <a class="btn"
+                   href=https://www.instagram.com/siti_rosmayanti04?lqvp=dnZ5ZzhjNzI0ZDZ5
+                   target="_blank">
+                   Kunjungi Instagram
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>TikTok</h3>
+                <p>@sitirosmayanti04</p>
+                <a class="btn"
+                   href="https://www.tiktok.com/@sitirosmayantiii04"
+                   target="_blank">
+                   Kunjungi TikTok
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 Siti Rosmayanti |
+            My Personal Portfolio
+        </p>
+    </footer>
+
+</body>
+</html>
